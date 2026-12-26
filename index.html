@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vinod Chaudhary — GIS Analyst &amp; Geoinformatics Specialist</title>
+  <meta
+    name="description"
+    content="Portfolio of Vinod Chaudhary, a GIS Analyst based in Ahmedabad specializing in ArcGIS Pro, ArcGIS Enterprise, QGIS, Electric Utility Networks, Remote Sensing, and Spatial Analytics."
+  />
+  <meta property="og:title" content="Vinod Chaudhary — GIS Analyst Portfolio" />
+  <meta
+    property="og:description"
+    content="Geospatial solutions, Electric Utility Network engineering, satellite remote sensing, and cartographic analytics."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1416'/%3E%3Ccircle cx='32' cy='32' r='19' fill='none' stroke='%232fb7a5' stroke-width='2.5'/%3E%3Cpath d='M32 9v10M32 45v10M9 32h10M45 32h10' stroke='%23d99a45' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='32' r='5' fill='%23d99a45'/%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="Vinod Chaudhary Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="11" stroke="currentColor" stroke-width="1.6" />
+            <path d="M16 2.5v5.5M16 24v5.5M2.5 16h5.5M24 16h5.5" stroke="var(--accent-amber)" stroke-width="1.6" stroke-linecap="round" />
+            <circle cx="16" cy="16" r="3" fill="var(--accent-amber)" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">VINOD CHAUDHARY</span>
+          <span class="brand-sub">GIS · GEOINFORMATICS</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-label="Switch to light Day Map theme"
+          title="Toggle Day / Night Map theme"
+        >
+          <span class="theme-icon icon-sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <circle cx="12" cy="12" r="4.5" />
+              <path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6" />
+            </svg>
+          </span>
+          <span class="theme-icon icon-moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" />
+            </svg>
+          </span>
+          <span class="theme-label" id="themeLabel">Day Map</span>
+        </button>
+
+        <a class="btn btn-sm btn-primary nav-cta" href="#contact">Get in Touch</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero-gis-bg.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-grid-overlay"></div>
+        <!-- Subtle Topographic Contour Accent -->
+        <svg class="hero-contours" viewBox="0 0 1440 820" preserveAspectRatio="xMidYMid slice" fill="none">
+          <path d="M-80 680C180 600 320 710 560 610C820 500 960 620 1240 460C1380 380 1460 350 1560 360" stroke="currentColor" stroke-opacity="0.16" stroke-width="1" />
+          <path d="M-80 620C160 540 330 650 570 545C810 440 980 565 1230 390C1360 300 1450 280 1560 285" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" />
+          <path d="M-80 560C150 480 340 580 580 475C810 375 990 500 1220 315C1340 220 1440 210 1560 215" stroke="currentColor" stroke-opacity="0.08" stroke-width="1" />
+          <circle cx="1110" cy="240" r="3" fill="var(--accent-amber)" fill-opacity="0.7" />
+          <circle cx="1225" cy="390" r="2.5" fill="var(--accent-teal)" fill-opacity="0.75" />
+          <circle cx="965" cy="515" r="2.5" fill="var(--accent-teal)" fill-opacity="0.6" />
+          <path d="M1110 240L1225 390L965 515" stroke="var(--accent-teal)" stroke-opacity="0.22" stroke-dasharray="4 6" stroke-width="1" />
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="status-pill reveal">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Analyst (GIS) &middot; Amnex Infotechnologies</span>
+          </div>
+
+          <h1 class="hero-title reveal">
+            Vinod<br />
+            <span class="accent-gradient">Chaudhary</span>
+          </h1>
+
+          <p class="hero-role reveal">
+            GIS Analyst &nbsp;<span class="sep">/</span>&nbsp; Electric Utility Networks &nbsp;<span class="sep">/</span>&nbsp; Remote Sensing
+          </p>
+
+          <p class="hero-lead reveal">
+            Transforming complex spatial datasets, satellite imagery, and utility infrastructure
+            models into clear, decision-ready maps and geospatial intelligence across energy,
+            agriculture, regional planning, and smart infrastructure.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary" href="#projects">
+              Explore Projects
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 10h12M11 5l5 5-5 5" />
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="printResumeBtn">
+              <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 7V3h8v4M6 14H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1h-2M6 11h8v6H6z" />
+              </svg>
+              Print / Save CV
+            </button>
+            <a
+              class="btn btn-ghost"
+              href="https://www.linkedin.com/in/vinod-chaudhary-33698124b"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="LinkedIn profile"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <dl class="hero-metrics reveal">
+            <div class="metric-item">
+              <dt>Base Coordinates</dt>
+              <dd>23.0225° N, 72.5714° E</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Location</dt>
+              <dd>Ahmedabad, Gujarat</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Qualification</dt>
+              <dd>M.Sc. Geoinformatics</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-portrait-col reveal">
+          <figure class="portrait-plate">
+            <div class="plate-reticle tl" aria-hidden="true"></div>
+            <div class="plate-reticle tr" aria-hidden="true"></div>
+            <div class="plate-reticle bl" aria-hidden="true"></div>
+            <div class="plate-reticle br" aria-hidden="true"></div>
+
+            <div class="portrait-topbar">
+              <span class="mono-tag">EPSG:4326</span>
+              <span class="mono-tag live-tag">
+                <span class="tiny-dot" aria-hidden="true"></span>
+                PROFILE LAYER
+              </span>
+            </div>
+
+            <div class="portrait-frame">
+              <img
+                src="assets/profile.jpg"
+                alt="Portrait of Vinod Chaudhary, GIS Analyst"
+                class="portrait-img"
+                loading="eager"
+              />
+            </div>
+
+            <figcaption class="portrait-caption">
+              <div>
+                <strong>Vinod Chaudhary</strong>
+                <span>ArcGIS Pro &middot; QGIS &middot; Utility Network</span>
+              </div>
+              <span class="coord-chip">IN &middot; GJ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="scroll-indicator" aria-hidden="true">
+        <span>Scroll to survey</span>
+        <span class="scroll-line"></span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">01 &middot; Profile Summary</span>
+          <h2 class="section-title">Mapping complexity into<br />actionable spatial insight.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-p">
+              Experienced GIS Analyst with a strong background in Geographic Information Systems (GIS),
+              spatial data analysis, and geospatial solutions across multiple sectors.
+            </p>
+            <p>
+              Proficient in creating detailed maps, spatial models, charts, and technical reports that
+              support data-driven decision-making. Skilled in <strong>ArcGIS Pro</strong>,
+              <strong>ArcGIS Enterprise</strong>, <strong>QGIS</strong>, and geospatial database
+              management—including file geodatabases and enterprise geodatabases.
+            </p>
+            <p>
+              Hands-on experience spans <strong>Electric Utility Network</strong> implementation,
+              configuration, analysis, and asset management workflows, alongside
+              <strong>satellite image processing</strong>, remote sensing, image classification,
+              change detection, and spatial analytics for large-scale geospatial datasets.
+            </p>
+
+            <div class="sector-strip" aria-label="Industry domains">
+              <span class="sector-pill">Energy &amp; Utilities</span>
+              <span class="sector-pill">Sustainable Agriculture</span>
+              <span class="sector-pill">Smart Infrastructure</span>
+              <span class="sector-pill">Regional Planning &amp; EIA</span>
+              <span class="sector-pill">Transportation &amp; Mining</span>
+            </div>
+          </div>
+
+          <div class="capabilities-grid">
+            <article class="cap-card reveal">
+              <div class="cap-icon teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M13 2 4 14h7l-1 8 10-12h-7l1-8Z" />
+                </svg>
+              </div>
+              <h3>Utility Network GIS</h3>
+              <p>Topology, asset modelling, connectivity rules, subnetworks, tracing, validation, and CIM-based interoperability.</p>
+            </article>
+
+            <article class="cap-card reveal">
+              <div class="cap-icon amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18" />
+                </svg>
+              </div>
+              <h3>Remote Sensing</h3>
+              <p>Satellite image processing, land use/land cover classification, temporal change detection, and spectral analysis.</p>
+            </article>
+
+            <article class="cap-card reveal">
+              <div class="cap-icon teal" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z" />
+                  <path d="m3 12 9 4.5 9-4.5" />
+                  <path d="m3 16.5 9 4.5 9-4.5" />
+                </svg>
+              </div>
+              <h3>Enterprise Geodatabases</h3>
+              <p>File and enterprise geodatabase administration, georeferencing, high-accuracy digitisation, and multi-layer map production.</p>
+            </article>
+
+            <article class="cap-card reveal">
+              <div class="cap-icon amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18 3 21V6l6-3 6 3 6-3v15l-6 3-6-3Z" />
+                  <path d="M9 3v15M15 6v15" />
+                </svg>
+              </div>
+              <h3>Planning &amp; EIA Reports</h3>
+              <p>Regional planning, environmental impact assessment deliverables, carbon footprint mapping, and agri-traceability.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">02 &middot; Career Trajectory</span>
+          <h2 class="section-title">Professional Experience</h2>
+          <p class="section-desc">
+            A progression across research consulting, sustainable agriculture, and enterprise geospatial technology.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item current reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="date-badge active">03/2026 — Present</span>
+                <span class="role-tag">Current Role</span>
+              </div>
+              <h3 class="timeline-role">Analyst (GIS)</h3>
+              <p class="timeline-org">Amnex Infotechnologies Private Limited</p>
+              <p class="timeline-body">
+                Contributing to a leading geospatial and technology solutions organization delivering
+                GIS, remote sensing, utility network, smart infrastructure, AI, IoT, and digital
+                transformation projects across transportation, agriculture, energy, mining, and smart
+                city domains.
+              </p>
+              <div class="tag-row">
+                <span>GIS</span>
+                <span>Utility Network</span>
+                <span>Remote Sensing</span>
+                <span>Smart Infrastructure</span>
+                <span>Digital Transformation</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="date-badge">Duration: 1 Year 6 Months</span>
+                <span class="role-tag">Agri-GIS &amp; Sustainability</span>
+              </div>
+              <h3 class="timeline-role">GIS Executive</h3>
+              <p class="timeline-org">Amiha Agro Private Limited</p>
+              <p class="timeline-body">
+                Supported a sustainable agriculture company specializing in organic cotton, regenerative
+                farming, sustainability programs, carbon footprint assessment, traceability, and farmer
+                capacity-building initiatives across India.
+              </p>
+              <div class="tag-row">
+                <span>Sustainable Agriculture</span>
+                <span>Carbon Assessment</span>
+                <span>Traceability</span>
+                <span>Organic Cotton</span>
+                <span>Spatial Mapping</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="marker-core"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-meta">
+                <span class="date-badge">Duration: 1 Year</span>
+                <span class="role-tag">Consulting &amp; Planning</span>
+              </div>
+              <h3 class="timeline-role">GIS Analyst</h3>
+              <p class="timeline-org">Indian Geomatics Research Institute (IGRI)</p>
+              <p class="timeline-body">
+                Served as a consultant to prominent organizations for GIS mapping and spatial modelling,
+                regional planning studies, and Environmental Impact Assessment (EIA) report preparation.
+              </p>
+              <div class="tag-row">
+                <span>GIS Mapping</span>
+                <span>Spatial Modelling</span>
+                <span>Regional Planning</span>
+                <span>EIA Reports</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head split-head reveal">
+          <div>
+            <span class="section-kicker">03 &middot; Geospatial Layer Stack</span>
+            <h2 class="section-title">Technical Skills &amp; Tools</h2>
+          </div>
+          <p class="section-desc">
+            Filter layers like a GIS table of contents to explore software, spatial engineering, remote sensing, and web fundamentals.
+          </p>
+        </div>
+
+        <div class="layer-controls reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-chip active" data-filter="all" role="tab" aria-selected="true">
+            <span class="chip-dot dot-all"></span>All Layers
+          </button>
+          <button type="button" class="filter-chip" data-filter="software" role="tab" aria-selected="false">
+            <span class="chip-dot dot-teal"></span>GIS &amp; CAD
+          </button>
+          <button type="button" class="filter-chip" data-filter="utility" role="tab" aria-selected="false">
+            <span class="chip-dot dot-amber"></span>Utility &amp; Data
+          </button>
+          <button type="button" class="filter-chip" data-filter="rs" role="tab" aria-selected="false">
+            <span class="chip-dot dot-emerald"></span>Remote Sensing
+          </button>
+          <button type="button" class="filter-chip" data-filter="web" role="tab" aria-selected="false">
+            <span class="chip-dot dot-slate"></span>Web &amp; Cartography
+          </button>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <!-- Resume Explicit Tools & Core Skills -->
+          <div class="skill-card reveal" data-category="software">
+            <div class="skill-top">
+              <span class="layer-dot dot-teal"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>ArcGIS Pro</h3>
+            <p>Desktop mapping, spatial analysis, Utility Network authoring, and 2D/3D cartographic layouts.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="software">
+            <div class="skill-top">
+              <span class="layer-dot dot-teal"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>ArcGIS</h3>
+            <p>Full Esri GIS suite workflows for vector editing, map publishing, and geospatial data production.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="software">
+            <div class="skill-top">
+              <span class="layer-dot dot-teal"></span>
+              <span class="skill-tier">Proficient</span>
+            </div>
+            <h3>ArcGIS Enterprise</h3>
+            <p>Collaborative web GIS workflows, enterprise services, and centralized geospatial asset management.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="software">
+            <div class="skill-top">
+              <span class="layer-dot dot-teal"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>QGIS</h3>
+            <p>Open-source spatial analysis, raster/vector processing, plugin workflows, and print atlas creation.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="software">
+            <div class="skill-top">
+              <span class="layer-dot dot-teal"></span>
+              <span class="skill-tier">Proficient</span>
+            </div>
+            <h3>AutoCAD</h3>
+            <p>CAD drafting, engineering drawing interpretation, and seamless CAD-to-GIS data conversion.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="utility">
+            <div class="skill-top">
+              <span class="layer-dot dot-amber"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>Electric Utility Network</h3>
+            <p>Topology, asset modelling, connectivity rules, subnetworks, associations, tracing &amp; validation.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="utility">
+            <div class="skill-top">
+              <span class="layer-dot dot-amber"></span>
+              <span class="skill-tier">Proficient</span>
+            </div>
+            <h3>Geodatabases</h3>
+            <p>Design and management of file geodatabases and enterprise geodatabases for large spatial datasets.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="utility">
+            <div class="skill-top">
+              <span class="layer-dot dot-amber"></span>
+              <span class="skill-tier">Proficient</span>
+            </div>
+            <h3>CIM Interoperability</h3>
+            <p>Supporting data integration for utility operations, asset systems, and CIM-based interoperability.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="rs">
+            <div class="skill-top">
+              <span class="layer-dot dot-emerald"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>Satellite Image Processing</h3>
+            <p>Multi-spectral earth observation workflows supporting environmental, land, and regional studies.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="rs">
+            <div class="skill-top">
+              <span class="layer-dot dot-emerald"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>Classification &amp; Change Detection</h3>
+            <p>Image classification and temporal LULC change analysis to track landscape shifts accurately.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="rs">
+            <div class="skill-top">
+              <span class="layer-dot dot-emerald"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>Georeferencing &amp; Digitisation</h3>
+            <p>Accurate spatial registration of scanned maps/imagery and vector feature extraction.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <span class="layer-dot dot-slate"></span>
+              <span class="skill-tier">Core</span>
+            </div>
+            <h3>Map Creation</h3>
+            <p>Publication-grade thematic maps, analytical charts, and clear technical report visuals.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <span class="layer-dot dot-slate"></span>
+              <span class="skill-tier">Working</span>
+            </div>
+            <h3>HTML &amp; CSS</h3>
+            <p>Structured front-end web foundations for presenting interactive geospatial outputs and portfolios.</p>
+          </div>
+
+          <div class="skill-card reveal" data-category="web">
+            <div class="skill-top">
+              <span class="layer-dot dot-slate"></span>
+              <span class="skill-tier">Proficient</span>
+            </div>
+            <h3>Spatial Analytics &amp; EIA</h3>
+            <p>Integrating large multi-sector datasets to support regional planning and technical reporting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">04 &middot; Selected Work</span>
+          <h2 class="section-title">Featured Geospatial Projects</h2>
+          <p class="section-desc">
+            Interactive previews highlighting utility network architecture and remote sensing change detection.
+          </p>
+        </div>
+
+        <div class="projects-stack">
+          <!-- Project 1: Electric Utility Network -->
+          <article class="project-showcase reveal">
+            <div class="project-visual utility-visual">
+              <img
+                src="assets/project-utility-network.jpg"
+                alt="Conceptual isometric visualization of an electric utility GIS network"
+                class="project-img"
+              />
+              <!-- Interactive conceptual GIS layer overlay -->
+              <svg class="utility-overlay" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                <g class="layer-grid" id="layerGrid">
+                  <path d="M0 90h800M0 180h800M0 270h800M0 360h800M160 0v450M320 0v450M480 0v450M640 0v450" stroke="#7dd3c7" stroke-opacity="0.16" stroke-width="1" />
+                </g>
+                <g class="layer-feeders" id="layerFeeders">
+                  <path d="M138 148L247 177L376 226L547 152L648 118" stroke="#f6c76d" stroke-width="2.4" fill="none" stroke-dasharray="7 5" stroke-linecap="round" stroke-linejoin="round" class="trace-anim" />
+                  <path d="M247 177L226 319L376 226L516 286L547 152" stroke="#4fd1c5" stroke-width="2.1" fill="none" stroke-dasharray="5 5" stroke-linecap="round" stroke-linejoin="round" class="trace-anim" />
+                </g>
+                <g class="layer-nodes" id="layerNodes">
+                  <circle cx="247" cy="177" r="9" fill="none" stroke="#f6c76d" stroke-width="1.8" stroke-opacity="0.9" />
+                  <circle cx="247" cy="177" r="3.5" fill="#f6c76d" />
+                  <circle cx="547" cy="152" r="9" fill="none" stroke="#f6c76d" stroke-width="1.8" stroke-opacity="0.9" />
+                  <circle cx="547" cy="152" r="3.5" fill="#f6c76d" />
+                  <circle cx="226" cy="319" r="8" fill="none" stroke="#4fd1c5" stroke-width="1.8" stroke-opacity="0.9" />
+                  <circle cx="226" cy="319" r="3" fill="#4fd1c5" />
+                  <circle cx="516" cy="286" r="8" fill="none" stroke="#4fd1c5" stroke-width="1.8" stroke-opacity="0.9" />
+                  <circle cx="516" cy="286" r="3" fill="#4fd1c5" />
+                  <circle cx="376" cy="226" r="5" fill="#f6c76d" stroke="#091215" stroke-width="1.5" />
+                </g>
+              </svg>
+
+              <div class="visual-badge">Conceptual Schematic</div>
+
+              <div class="map-layer-bar" role="group" aria-label="Toggle conceptual utility map layers">
+                <button type="button" class="mini-toggle active" data-layer="layerFeeders" aria-pressed="true">
+                  <span class="mini-dot teal"></span>Feeders
+                </button>
+                <button type="button" class="mini-toggle active" data-layer="layerNodes" aria-pressed="true">
+                  <span class="mini-dot amber"></span>Substations
+                </button>
+                <button type="button" class="mini-toggle active" data-layer="layerGrid" aria-pressed="true">
+                  <span class="mini-dot slate"></span>Grid
+                </button>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-pill">PROJECT 01</span>
+                <span class="mono-pill subtle">ArcGIS Pro &middot; Utility Network</span>
+              </div>
+              <h3>Electric Utility Network Development</h3>
+              <p>
+                Developed and configured an Electric Utility Network using ArcGIS Pro, encompassing
+                network topology, asset modelling, connectivity rules, subnetworks, and associations.
+                Managed geospatial utility assets, executed network tracing and validation, and
+                supported data integration for utility operations, asset management, and CIM-based
+                system interoperability.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Configured network topology, connectivity rules, subnetworks &amp; associations</li>
+                <li>Performed upstream/downstream network tracing and error validation</li>
+                <li>Supported CIM-based interoperability &amp; operational asset integration</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-modal-open="utilityModal">
+                  Inspect Workflow
+                </button>
+                <span class="tag-inline">ArcGIS Pro &middot; Asset Modelling &middot; CIM</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Kutch LULC Change Analysis -->
+          <article class="project-showcase reverse reveal">
+            <div class="project-visual compare-visual" id="lulcCompare" data-split="52">
+              <img
+                src="assets/project-kutch-lulc.jpg"
+                alt="Illustrative satellite view inspired by the Kutch landscape in natural tones"
+                class="project-img compare-base"
+              />
+              <div class="compare-overlay-wrap" aria-hidden="true">
+                <img
+                  src="assets/project-kutch-lulc.jpg"
+                  alt=""
+                  class="project-img compare-spectral"
+                />
+              </div>
+
+              <div class="compare-handle" id="compareHandle" aria-hidden="true">
+                <span class="handle-line"></span>
+                <span class="handle-knob">
+                  <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m7 6-4 4 4 4M13 6l4 4-4 4" />
+                  </svg>
+                </span>
+              </div>
+
+              <input
+                type="range"
+                min="8"
+                max="92"
+                value="52"
+                class="compare-range"
+                id="compareRange"
+                aria-label="Compare natural view and illustrative spectral view for Kutch LULC project"
+              />
+
+              <span class="compare-label left">Natural View</span>
+              <span class="compare-label right">Spectral Contrast</span>
+              <div class="visual-badge">Illustrative Satellite Visual</div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="mono-pill">PROJECT 02</span>
+                <span class="mono-pill subtle">2023 – 04/2023 &middot; Kutch</span>
+              </div>
+              <h3>Land Use &amp; Land Cover Change Analysis</h3>
+              <p>
+                Conducted a Land Use and Land Cover (LULC) change analysis focused on the Kutch
+                region during the 2023 – 04/2023 study window. Observed and mapped notable land
+                surface changes over the analysis period using remote sensing and GIS spatial
+                analysis workflows.
+              </p>
+
+              <ul class="project-highlights">
+                <li>Study Area: Kutch, Gujarat &nbsp;|&nbsp; Period: 2023 – 04/2023</li>
+                <li>Observed notable land use and land cover shifts across the landscape</li>
+                <li>Drag the preview slider to compare natural vs. spectral-enhanced representation</li>
+              </ul>
+
+              <div class="project-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-modal-open="kutchModal">
+                  Inspect Workflow
+                </button>
+                <span class="tag-inline">Remote Sensing &middot; Change Detection &middot; Kutch</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">05 &middot; Academic Background</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-period">09/2022 — 06/2023</span>
+              <span class="edu-badge">Postgraduate</span>
+            </div>
+            <h3>Master's Degree in Geoinformatics</h3>
+            <p class="edu-school">Gujarat University</p>
+            <p class="edu-note">
+              Focused on Geographic Information Systems (GIS), remote sensing, satellite image
+              processing, spatial modelling, and geospatial database workflows.
+            </p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <span class="edu-period">2017 — 2021</span>
+              <span class="edu-badge">Undergraduate</span>
+            </div>
+            <h3>Bachelor of Science in Chemistry</h3>
+            <p class="edu-school">Gujarat University</p>
+            <p class="edu-note">
+              Built a disciplined analytical and scientific foundation supporting environmental
+              reporting, data interpretation, and quantitative geospatial work.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-kicker">06 &middot; Coordinates &amp; Contact</span>
+            <h2 class="section-title">Let's build clear<br />geospatial solutions.</h2>
+            <p class="section-desc">
+              Available to connect regarding GIS analysis, Electric Utility Network engineering,
+              remote sensing projects, and geospatial collaborations.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="label">Email</span>
+                  <a href="mailto:vinod28a@gmail.com">vinod28a@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="vinod28a@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92Z" />
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="label">Phone</span>
+                  <a href="tel:+918160438302">+91 81604 38302</a>
+                </div>
+                <button type="button" class="copy-btn" data-copy="8160438302" aria-label="Copy phone number">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="label">Location</span>
+                  <span>Ahmedabad, Gujarat, India</span>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6ZM2 9h4v12H2z" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </div>
+                <div class="contact-detail">
+                  <span class="label">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/vinod-chaudhary-33698124b" target="_blank" rel="noopener noreferrer">
+                    vinod-chaudhary-33698124b ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-head">
+              <span class="mono-tag">DISPATCH MESSAGE</span>
+              <span class="mono-tag muted">Direct Mail Compose</span>
+            </div>
+
+            <div class="field-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Aarav Patel" required />
+            </div>
+
+            <div class="field-group">
+              <label for="senderEmail">Email Address</label>
+              <input type="email" id="senderEmail" name="email" placeholder="you@organization.com" required />
+            </div>
+
+            <div class="field-group">
+              <label for="senderSubject">Topic</label>
+              <select id="senderSubject" name="subject">
+                <option value="GIS Project Inquiry">GIS Project Inquiry</option>
+                <option value="Utility Network Opportunity">Utility Network Opportunity</option>
+                <option value="Remote Sensing / LULC Study">Remote Sensing / LULC Study</option>
+                <option value="Career / Collaboration">Career / Collaboration</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Share a brief note about your project or opportunity..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-full">
+                Open Email Draft
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M17 3 9 11M17 3l-5 14-3-6-6-3 14-5Z" />
+                </svg>
+              </button>
+              <button type="button" class="btn btn-secondary btn-full" id="copyDraftBtn">
+                Copy Message Text
+              </button>
+            </div>
+            <p class="form-note">Opens your email client addressed directly to <strong>vinod28a@gmail.com</strong>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Vinod Chaudhary</strong>
+        <span>GIS Analyst &middot; Ahmedabad &middot; 23.0225° N, 72.5714° E</span>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#top" class="back-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Subtle Cursor Coordinate HUD (Desktop only) -->
+  <div class="coord-hud" id="coordHud" aria-hidden="true">
+    <span class="hud-dot"></span>
+    <span id="coordText">23.0225° N &nbsp;72.5714° E</span>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Project Modals -->
+  <dialog class="case-modal" id="utilityModal" aria-labelledby="utilityModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-pill">PROJECT 01 · WORKFLOW</span>
+          <h3 id="utilityModalTitle">Electric Utility Network Development</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">✕</button>
+      </div>
+      <p class="modal-summary">
+        Built and configured in <strong>ArcGIS Pro</strong> to model electric utility infrastructure with reliable topology,
+        tracing, validation, and standards-ready data interoperability.
+      </p>
+      <div class="workflow-steps">
+        <div class="wf-step">
+          <span class="wf-num">01</span>
+          <h4>Asset Modelling &amp; Topology</h4>
+          <p>Structured electric domain assets, network topology, and spatial associations within the Utility Network schema.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">02</span>
+          <h4>Connectivity Rules &amp; Subnetworks</h4>
+          <p>Defined connectivity rules and subnetwork configurations to accurately reflect electrical feeder behavior.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">03</span>
+          <h4>Tracing &amp; Validation</h4>
+          <p>Managed geospatial utility assets while running network tracing and topology validation checks.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">04</span>
+          <h4>CIM System Interoperability</h4>
+          <p>Supported data integration pipelines for utility operations, asset management, and CIM-based interoperability.</p>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <span class="mono-tag">Tools: ArcGIS Pro &middot; Utility Network &middot; Geodatabase</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="case-modal" id="kutchModal" aria-labelledby="kutchModalTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <div>
+          <span class="mono-pill">PROJECT 02 · WORKFLOW</span>
+          <h3 id="kutchModalTitle">Land Use &amp; Land Cover Change Analysis — Kutch</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close modal">✕</button>
+      </div>
+      <p class="modal-summary">
+        Temporal earth-observation analysis conducted over <strong>Kutch, Gujarat</strong> for the
+        <strong>2023 – 04/2023</strong> study period, observing notable changes across land cover patterns.
+      </p>
+      <div class="workflow-steps">
+        <div class="wf-step">
+          <span class="wf-num">01</span>
+          <h4>Study Area Definition</h4>
+          <p>Scoped the Kutch region of Gujarat for the 2023 – 04/2023 monitoring period using reference GIS boundaries.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">02</span>
+          <h4>Image Processing</h4>
+          <p>Applied satellite image processing and spatial alignment workflows to prepare consistent analysis layers.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">03</span>
+          <h4>Classification &amp; Comparison</h4>
+          <p>Performed land use and land cover classification to differentiate terrain and surface cover classes.</p>
+        </div>
+        <div class="wf-step">
+          <span class="wf-num">04</span>
+          <h4>Change Observation</h4>
+          <p>Documented spatial changes observed on land across the period in clear cartographic outputs.</p>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <span class="mono-tag">Note: Preview imagery is illustrative satellite art.</span>
+        <button type="button" class="btn btn-secondary btn-sm" data-modal-close>Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
